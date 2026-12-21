@@ -1,0 +1,2 @@
+# Solo para empaquetar; la app usa solo la stdlib
+pyinstaller>=6.0
